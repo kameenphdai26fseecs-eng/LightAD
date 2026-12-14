@@ -1,0 +1,172 @@
+{
+  "mvtec": {
+    "dev": "visa",
+    "base": "backbone=dinov2reg_vitl14__layers=middle2__k_fracs=0.01-0.05-0.2__radius=2__top_frac=0.03",
+    "base_dev_score": 91.02,
+    "factors": [
+      {
+        "factor": "feat_pool",
+        "best_value": 3,
+        "dev_score": 84.46,
+        "base_dev_score": 91.02,
+        "kept": false
+      },
+      {
+        "factor": "layers",
+        "best_value": "mid_range",
+        "dev_score": 90.88,
+        "base_dev_score": 91.02,
+        "kept": false
+      },
+      {
+        "factor": "layer_norm",
+        "best_value": "calib",
+        "dev_score": 91.08,
+        "base_dev_score": 91.02,
+        "kept": false
+      },
+      {
+        "factor": "sigma",
+        "best_value": 2.0,
+        "dev_score": 91.09,
+        "base_dev_score": 91.02,
+        "kept": false
+      },
+      {
+        "factor": "ensemble",
+        "best_value": "dinov2reg_vitb14",
+        "dev_score": 90.75,
+        "base_dev_score": 91.02,
+        "kept": false
+      }
+    ],
+    "combined": "backbone=dinov2reg_vitl14__layers=middle2__k_fracs=0.01-0.05-0.2__radius=2__top_frac=0.03",
+    "combined_dev_score": 91.02,
+    "best_single": "backbone=dinov2reg_vitl14__layers=middle2__k_fracs=0.01-0.05-0.2__radius=2__top_frac=0.03__sigma=2.0",
+    "best_single_dev_score": 91.09,
+    "final": "backbone=dinov2reg_vitl14__layers=middle2__k_fracs=0.01-0.05-0.2__radius=2__top_frac=0.03",
+    "final_config": {
+      "backbone": "dinov2reg_vitl14",
+      "image_size": 448,
+      "layers": "middle2",
+      "k_fracs": [
+        0.01,
+        0.05,
+        0.2
+      ],
+      "radius": 2,
+      "tta": false,
+      "top_frac": 0.03,
+      "fg_mask": false,
+      "feat_pool": 1,
+      "layer_norm": "none",
+      "sigma": 4.0,
+      "ensemble": null
+    },
+    "target": "mvtec",
+    "target_metrics": {
+      "I-AUROC": 92.97087582735321,
+      "I-AP": 96.57044856310337,
+      "I-F1max": 93.47853205306197,
+      "P-AUROC": 90.64679196335982,
+      "P-AP": 49.88342713572213,
+      "P-F1max": 50.03300238032425,
+      "AUPRO": 87.60878270527463,
+      "ms_per_image": 74.52164857283883
+    },
+    "round1_target_metrics": {
+      "I-AUROC": 92.97087582735321,
+      "I-AP": 96.57044856310337,
+      "I-F1max": 93.47853205306197,
+      "P-AUROC": 90.64679196335982,
+      "P-AP": 49.88342713572213,
+      "P-F1max": 50.03300238032425,
+      "AUPRO": 87.60878270527463,
+      "ms_per_image": 74.52164857283883
+    }
+  },
+  "visa": {
+    "dev": "mvtec",
+    "base": "layers=middle2__k_fracs=0.1__radius=2__top_frac=0.03",
+    "base_dev_score": 90.46,
+    "factors": [
+      {
+        "factor": "feat_pool",
+        "best_value": 3,
+        "dev_score": 87.29,
+        "base_dev_score": 90.46,
+        "kept": false
+      },
+      {
+        "factor": "layers",
+        "best_value": "mid_range",
+        "dev_score": 90.33,
+        "base_dev_score": 90.46,
+        "kept": false
+      },
+      {
+        "factor": "layer_norm",
+        "best_value": "calib",
+        "dev_score": 90.46,
+        "base_dev_score": 90.46,
+        "kept": false
+      },
+      {
+        "factor": "sigma",
+        "best_value": 8.0,
+        "dev_score": 90.44,
+        "base_dev_score": 90.46,
+        "kept": false
+      },
+      {
+        "factor": "ensemble",
+        "best_value": "dinov2reg_vitl14",
+        "dev_score": 90.77,
+        "base_dev_score": 90.46,
+        "kept": false
+      }
+    ],
+    "combined": "layers=middle2__k_fracs=0.1__radius=2__top_frac=0.03",
+    "combined_dev_score": 90.46,
+    "best_single": "layers=middle2__k_fracs=0.1__radius=2__top_frac=0.03__ensemble=dinov2reg_vitl14",
+    "best_single_dev_score": 90.77,
+    "final": "layers=middle2__k_fracs=0.1__radius=2__top_frac=0.03",
+    "final_config": {
+      "backbone": "dinov2_vitb14",
+      "image_size": 448,
+      "layers": "middle2",
+      "k_fracs": [
+        0.1
+      ],
+      "radius": 2,
+      "tta": false,
+      "top_frac": 0.03,
+      "fg_mask": false,
+      "feat_pool": 1,
+      "layer_norm": "none",
+      "sigma": 4.0,
+      "ensemble": null
+    },
+    "target": "visa",
+    "target_metrics": {
+      "I-AUROC": 83.95124312431244,
+      "I-AP": 86.63848076886391,
+      "I-F1max": 82.19991368474517,
+      "P-AUROC": 94.65293185088181,
+      "P-AP": 35.73672443824146,
+      "P-F1max": 39.46939188316325,
+      "AUPRO": 88.30342508358761,
+      "ms_per_image": 32.28150640341223
+    },
+    "round1_target_metrics": {
+      "I-AUROC": 83.95124312431244,
+      "I-AP": 86.63848076886391,
+      "I-F1max": 82.19991368474517,
+      "P-AUROC": 94.65293185088181,
+      "P-AP": 35.73672443824146,
+      "P-F1max": 39.46939188316325,
+      "AUPRO": 88.30342508358761,
+      "ms_per_image": 32.28150640341223
+    }
+  }
+}

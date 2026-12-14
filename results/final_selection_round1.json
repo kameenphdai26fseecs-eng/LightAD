@@ -1,0 +1,200 @@
+{
+  "mvtec": {
+    "dev": "visa",
+    "base": "base",
+    "base_dev_score": 86.88,
+    "factors": [
+      {
+        "factor": "backbone",
+        "best_value": "dinov2reg_vitl14",
+        "dev_score": 87.63,
+        "base_dev_score": 86.88,
+        "kept": true
+      },
+      {
+        "factor": "image_size",
+        "best_value": 518,
+        "dev_score": 86.66,
+        "base_dev_score": 86.88,
+        "kept": false
+      },
+      {
+        "factor": "layers",
+        "best_value": "middle2",
+        "dev_score": 89.31,
+        "base_dev_score": 86.88,
+        "kept": true
+      },
+      {
+        "factor": "k_fracs",
+        "best_value": [
+          0.01,
+          0.05,
+          0.2
+        ],
+        "dev_score": 87.98,
+        "base_dev_score": 86.88,
+        "kept": true
+      },
+      {
+        "factor": "radius",
+        "best_value": 2,
+        "dev_score": 87.82,
+        "base_dev_score": 86.88,
+        "kept": true
+      },
+      {
+        "factor": "tta",
+        "best_value": true,
+        "dev_score": 87.21,
+        "base_dev_score": 86.88,
+        "kept": false
+      },
+      {
+        "factor": "top_frac",
+        "best_value": 0.03,
+        "dev_score": 87.52,
+        "base_dev_score": 86.88,
+        "kept": true
+      },
+      {
+        "factor": "fg_mask",
+        "best_value": true,
+        "dev_score": 86.55,
+        "base_dev_score": 86.88,
+        "kept": false
+      }
+    ],
+    "combined": "backbone=dinov2reg_vitl14__layers=middle2__k_fracs=0.01-0.05-0.2__radius=2__top_frac=0.03",
+    "combined_dev_score": 91.02,
+    "best_single": "layers=middle2",
+    "best_single_dev_score": 89.31,
+    "final": "backbone=dinov2reg_vitl14__layers=middle2__k_fracs=0.01-0.05-0.2__radius=2__top_frac=0.03",
+    "final_config": {
+      "backbone": "dinov2reg_vitl14",
+      "image_size": 448,
+      "layers": "middle2",
+      "k_fracs": [
+        0.01,
+        0.05,
+        0.2
+      ],
+      "radius": 2,
+      "tta": false,
+      "top_frac": 0.03,
+      "fg_mask": false,
+      "feat_pool": 1,
+      "layer_norm": "none",
+      "sigma": 4.0,
+      "ensemble": null
+    },
+    "target": "mvtec",
+    "target_metrics": {
+      "I-AUROC": 92.97087582735321,
+      "I-AP": 96.57044856310337,
+      "I-F1max": 93.47853205306197,
+      "P-AUROC": 90.64679196335982,
+      "P-AP": 49.88342713572213,
+      "P-F1max": 50.03300238032425,
+      "AUPRO": 87.60878270527463,
+      "ms_per_image": 74.52164857283883
+    }
+  },
+  "visa": {
+    "dev": "mvtec",
+    "base": "base",
+    "base_dev_score": 87.44,
+    "factors": [
+      {
+        "factor": "backbone",
+        "best_value": "dinov2reg_vitb14",
+        "dev_score": 87.78,
+        "base_dev_score": 87.44,
+        "kept": false
+      },
+      {
+        "factor": "image_size",
+        "best_value": 518,
+        "dev_score": 87.74,
+        "base_dev_score": 87.44,
+        "kept": false
+      },
+      {
+        "factor": "layers",
+        "best_value": "middle2",
+        "dev_score": 88.27,
+        "base_dev_score": 87.44,
+        "kept": true
+      },
+      {
+        "factor": "k_fracs",
+        "best_value": [
+          0.1
+        ],
+        "dev_score": 88.23,
+        "base_dev_score": 87.44,
+        "kept": true
+      },
+      {
+        "factor": "radius",
+        "best_value": 2,
+        "dev_score": 88.73,
+        "base_dev_score": 87.44,
+        "kept": true
+      },
+      {
+        "factor": "tta",
+        "best_value": true,
+        "dev_score": 87.55,
+        "base_dev_score": 87.44,
+        "kept": false
+      },
+      {
+        "factor": "top_frac",
+        "best_value": 0.03,
+        "dev_score": 88.56,
+        "base_dev_score": 87.44,
+        "kept": true
+      },
+      {
+        "factor": "fg_mask",
+        "best_value": true,
+        "dev_score": 86.69,
+        "base_dev_score": 87.44,
+        "kept": false
+      }
+    ],
+    "combined": "layers=middle2__k_fracs=0.1__radius=2__top_frac=0.03",
+    "combined_dev_score": 90.46,
+    "best_single": "radius=2",
+    "best_single_dev_score": 88.73,
+    "final": "layers=middle2__k_fracs=0.1__radius=2__top_frac=0.03",
+    "final_config": {
+      "backbone": "dinov2_vitb14",
+      "image_size": 448,
+      "layers": "middle2",
+      "k_fracs": [
+        0.1
+      ],
+      "radius": 2,
+      "tta": false,
+      "top_frac": 0.03,
+      "fg_mask": false,
+      "feat_pool": 1,
+      "layer_norm": "none",
+      "sigma": 4.0,
+      "ensemble": null
+    },
+    "target": "visa",
+    "target_metrics": {
+      "I-AUROC": 83.95124312431244,
+      "I-AP": 86.63848076886391,
+      "I-F1max": 82.19991368474517,
+      "P-AUROC": 94.65293185088181,
+      "P-AP": 35.73672443824146,
+      "P-F1max": 39.46939188316325,
+      "AUPRO": 88.30342508358761,
+      "ms_per_image": 32.28150640341223
+    }
+  }
+}

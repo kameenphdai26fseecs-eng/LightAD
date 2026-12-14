@@ -1,0 +1,14 @@
+{
+  "main": {
+    "setting": "backbone=dinov2reg_vitl14__layers=middle2__k_fracs=0.01-0.05-0.2__radius=2__top_frac=0.03",
+    "avg_dev_score_visa_mvtec": 90.71
+  },
+  "fast": {
+    "setting": "layers=middle2__k_fracs=0.1__radius=2__top_frac=0.03",
+    "avg_dev_score_visa_mvtec": 89.71
+  },
+  "base": {
+    "setting": "base",
+    "avg_dev_score_visa_mvtec": null
+  }
+}

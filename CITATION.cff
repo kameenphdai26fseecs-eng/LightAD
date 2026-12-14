@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "LightAD: Training-Free Zero-Shot Industrial Anomaly Detection by Within-Image Patch Contrast on Frozen DINOv2 Features"
+type: software
+authors:
+  - family-names: Anees
+    given-names: Rimsha
+    affiliation: "SEECS, National University of Sciences and Technology (NUST)"
+  - family-names: Ameen
+    given-names: Kanwal
+    affiliation: "SEECS, National University of Sciences and Technology (NUST)"
+  - family-names: Fatima
+    given-names: Mulika
+    affiliation: "SEECS, National University of Sciences and Technology (NUST)"
+license: MIT
+version: "1.0"
+date-released: "2026-12-14"
+repository-code: "https://github.com/kameenphdai26fseecs-eng/LightAD"
+keywords:
+  - zero-shot anomaly detection
+  - industrial inspection
+  - DINOv2
+  - patch contrast
